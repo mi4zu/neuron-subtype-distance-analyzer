@@ -19,6 +19,7 @@ You can verify the installation by typing the terminal ```command docker --versi
 - requirements.txt
 
 This is the code which needs to be included in each file inside the project root: 
+
 Dockerfile: 
 ```
 FROM python:3.11-slim
@@ -55,6 +56,7 @@ statsmodels
 - Output files are in the outputs/ directory
   - Every output should be a folder which includes the following files: 
  <img width="631" height="288" alt="Screenshot 2026-12-29 213808" src="https://github.com/user-attachments/assets/321a3aa9-4cb1-45fc-a9b4-0a10ed3ea272" />
+
 - The main entrypoint is main.py, and to run the batch, you'll use run_all.sh
 
 Prior to running the script, you'll want to ensure that your directory is to the ENTIRE repo, not just one folder. If you have the directory in one specific folder when you run the command in the terminal, it will not be able to find the input or configuration files.
@@ -77,6 +79,7 @@ docker build -t snc-svg-analysis .
 ```
 (Please don't forget the period at the end.)
 When you open the image in the Docker container, it should look like this: 
+
 <img width="553" height="210" alt="Screenshot 2026-12-29 221907" src="https://github.com/user-attachments/assets/4edad811-48c7-40ed-a851-c14ea2945e8f" />
 
 This created an image named snc-svg-analysis. 
@@ -93,7 +96,9 @@ docker run --rm -it -v "${PWD}:/app" snc-svg-analysis bash
 - ```-v "${PWD}:/app"``` will put the current project folder into the container at /app.
 
 When you run the container shell, it should then show you a new root with the format ```root@"insert randomized number here":/app#```: 
+
 <img width="233" height="20" alt="Screenshot 2026-12-29 225428" src="https://github.com/user-attachments/assets/1a66981d-523d-4afb-bc34-5379472ae121" />
+
 You can type and write code right after that app# statement. 
 
 ## Step 5a: Running A Single File 
