@@ -67,10 +67,14 @@ The script requires a Case ID. In this sample script, the case ID is SAMPLE_001.
 The script can also contain a configuration file. In the case of this repo, the path for it would be written out as: ```--config snc_svg_analysis/configv3.1.yaml```
 
 Your final command should look like: 
-```docker run --rm -v "${PWD}:/app" snc-svg-analysis python snc_svg_analysis/main.py --svg inputs/immunoanalysis_inputs/"insert file name here".svg --case-id SAMPLE_001 --config snc_svg_analysis/configv3.1.yaml```
+```
+docker run --rm -v "${PWD}:/app" snc-svg-analysis python snc_svg_analysis/main.py --svg inputs/immunoanalysis_inputs/"insert file name here".svg --case-id SAMPLE_001 --config snc_svg_analysis/configv3.1.yaml
+```
 
 The batch script usage is: 
-```bash run_all.sh <input_dir> <config_file> <IMMUNO|RNA>```
+```
+bash run_all.sh <input_dir> <config_file> <IMMUNO|RNA>
+```
 
 
 
